@@ -31,7 +31,7 @@
   </tr>
   <tr>
     <td><b>Сүүлийн хувилбар</b></td>
-    <td>Mac-д зориулсан DocTabs 2.0, 2026 оны 12-р сар. <a href="https://github.com/doctabsapp/DocTabs-releases/releases/latest">Юу шинэчлэгдсэнийг үзэх</a>.</td>
+    <td>Mac, Windows-д зориулсан DocTabs 2.0, 2026 оны 12-р сар. <a href="https://github.com/doctabsapp/DocTabs-releases/releases/latest">Юу шинэчлэгдсэнийг үзэх</a>.</td>
   </tr>
   <tr>
     <td><b>Анхны хувилбар</b></td>

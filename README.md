@@ -23,7 +23,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp">
-  <img src="assets/hero-light.webp" alt="DocTabs 2 for Mac: open Word, Excel and PowerPoint files as a row of tabs right above the Office window">
+  <img src="assets/hero-light.webp" alt="DocTabs 2: open Word, Excel and PowerPoint files as a row of tabs right above the Office window">
 </picture>
 
 <br>
@@ -35,7 +35,7 @@ DocTabs puts every open document in one row of tabs, so the file you need is alw
 
 <br>
 
-## New in DocTabs 2 for Mac
+## New in DocTabs 2
 
 <table>
   <tr>
@@ -53,7 +53,7 @@ DocTabs puts every open document in one row of tabs, so the file you need is alw
         <img src="assets/feature-search-light.webp" alt="Search results for budget: open files, a recently closed file and a workspace">
       </picture>
       <h3>Type a name. You’re there.</h3>
-      <p>Press <kbd>⌃</kbd> <kbd>K</kbd> to search your open files, the last 10 you closed and your workspaces.</p>
+      <p>Search your open files, the last 10 you closed and your workspaces. Press <kbd>⌃</kbd> <kbd>K</kbd> on Mac, <kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>K</kbd> on Windows.</p>
     </td>
   </tr>
 </table>
@@ -89,18 +89,19 @@ DocTabs puts every open document in one row of tabs, so the file you need is alw
 
 ### Keep your hands on the keyboard
 
-| Shortcut | What it does |
-|:--|:--|
-| <kbd>⌃</kbd> <kbd>K</kbd> | Search your files |
-| <kbd>⌃</kbd> <kbd>Tab</kbd> | Next tab |
-| <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>Tab</kbd> | Previous tab |
-| <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>1</kbd> … <kbd>9</kbd> | Straight to that tab |
+| Mac | Windows | What it does |
+|:--|:--|:--|
+| <kbd>⌃</kbd> <kbd>K</kbd> | <kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>K</kbd> | Search your files |
+| <kbd>⌃</kbd> <kbd>Tab</kbd> | <kbd>Ctrl</kbd> <kbd>Tab</kbd> | Next tab |
+| <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>Tab</kbd> | <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>Tab</kbd> | Previous tab |
 
-<sub>They work while Word, Excel or PowerPoint is in front. To turn them off, click the DocTabs icon in the menu bar and choose <b>Settings → Keyboard Shortcuts</b>.</sub>
+On Mac, <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>1</kbd> … <kbd>9</kbd> goes straight to a tab.
+
+<sub>Shortcuts work while Word, Excel or PowerPoint is in front. To turn them off, click the DocTabs icon and choose <b>Settings → Keyboard Shortcuts</b>.</sub>
 
 <br>
 
-## On Mac and Windows
+## Every day
 
 <table>
   <tr>
@@ -125,7 +126,7 @@ DocTabs puts every open document in one row of tabs, so the file you need is alw
   </tr>
   <tr>
     <td width="31%"><b>Where was that saved?</b></td>
-    <td>Mac: right-click a tab, then <b>Show in Finder</b>.<br>Windows: double-click a tab, then click the magnifying glass.</td>
+    <td>Right-click a tab, then choose <b>Show in Finder</b> on Mac or <b>Show in File Explorer</b> on Windows.</td>
   </tr>
   <tr>
     <td width="31%"><b>Out of the way</b></td>
@@ -155,7 +156,8 @@ DocTabs puts every open document in one row of tabs, so the file you need is alw
 ### Windows
 
 1. Open [DocTabs on the Microsoft Store](https://apps.microsoft.com/detail/9pj1jq22qp0w) and click **Get**.
-2. Look for the DocTabs icon in the taskbar, next to the clock. If it’s hidden, click the **^** arrow.
+2. Open DocTabs, choose your settings and click **Get Started**.
+3. Look for the DocTabs icon in the taskbar, next to the clock. If it’s hidden, click the **^** arrow.
 
 Need a hand? The [install guide](https://doctabs.app/guide/) has pictures for every step.
 
@@ -182,10 +184,10 @@ See what changed in each version on the [Releases](https://github.com/doctabsapp
 
 ## Your files stay yours
 
-- **What DocTabs knows:** the names, locations and save status of your open files. On Mac, it also checks file names and dates in the same folder to spot a newer version.
+- **What DocTabs knows:** the names, locations and save status of your open files. It also checks file names and dates in the same folder to spot a newer version.
 - **What it never does:** read what’s inside, or send anything about your files.
 - **When it acts:** it opens, saves or closes a file only when you ask.
-- **An anonymous count, if you like.** You can share one signal a day so we know how many people use DocTabs: a random ID, the app and system versions, and the language. On Mac it is off unless you turn it on. On Windows it is on, and you can turn it off. You’ll find it in the DocTabs menu, under **Settings → Share Anonymous Usage Data**.
+- **An anonymous count, if you like.** You can share one signal a day so we know how many people use DocTabs: a random ID, the app and system versions, and the language. It is off unless you turn it on. You’ll find it in the DocTabs menu, under **Settings → Share Anonymous Usage Data**.
 
 Read the full [Privacy Policy](https://doctabs.app/privacy/).
 
