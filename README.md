@@ -1,117 +1,217 @@
 <p align="center">
-  <img src="assets/icon.png" width="96" height="96" alt="DocTabs">
+  <br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/doctabs-logo-dark.svg">
+    <img src="assets/doctabs-logo-light.svg" width="280" alt="DocTabs">
+  </picture>
 </p>
 
-<h1 align="center">DocTabs</h1>
+<h3 align="center">Every open Word, Excel and PowerPoint file.<br>One click away.</h3>
 
 <p align="center">
-  <b>Every open Word, Excel and PowerPoint file. One click away.</b><br>
-  Tabs for Microsoft Office, on Mac and Windows. Free.
+  <a href="https://github.com/doctabsapp/DocTabs-releases/releases/latest/download/DocTabs.dmg"><img src="assets/button-mac.png" width="216" height="48" alt="Download for Mac"></a>
+  &nbsp;
+  <a href="https://apps.microsoft.com/detail/9pj1jq22qp0w"><img src="assets/button-windows.png" width="216" height="48" alt="Get it for Windows"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/doctabsapp/DocTabs-releases/releases/latest/download/DocTabs.dmg"><b>Download for Mac</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://apps.microsoft.com/detail/9pj1jq22qp0w"><b>Download for Windows</b></a>
-  &nbsp;·&nbsp;
+  Free. No account.<br>
   <a href="https://doctabs.app">doctabs.app</a>
 </p>
+
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/screenshot-dark.png">
   <img src="assets/screenshot-light.png" alt="DocTabs 2 for Mac: open Word, Excel and PowerPoint files as a row of tabs right above the Office window">
 </picture>
 
-Every time you switch files, you lose a few seconds and a little focus. Open the Window menu, scan the list, find the window. Do that dozens of times a day and it quietly drains your time and energy. DocTabs puts every open document in one row of tabs, so the file you need is always one click away.
+<br>
+<br>
 
-**DocTabs 2 is here for Mac.** Here is what's new.
+Every time you switch files, you lose a few seconds and a little focus. Dozens of times a day, that quietly drains your time and energy.
+
+DocTabs puts every open document in one row of tabs, so the file you need is always one click away.
+
+<br>
 
 ## New in DocTabs 2 for Mac
 
-- **Right above your work.** The bar sits right above your Office window and moves with it. Want it somewhere else? Drag it away and it floats. Bring it back to the window and it attaches again.
-- **Type a few letters. There's your file.** Search looks through your open files, the last 10 you closed and your workspaces, by name or folder.
-- **Know when there's a newer version.** If Contract_v2 is open and Contract_v3 is in the same folder, the tab shows an arrow. Right-click it to open the newer one.
-- **Pick up where you left off.** Quit Word, Excel or PowerPoint with several files open, and DocTabs offers to reopen them next time.
-- **The whole project, together.** Save a set of files as a workspace and open them all at once. Pin the tabs you always need, and give them colors.
-- **See what isn't saved.** A dot marks every tab with unsaved changes. **Save All** in the **+** menu saves them in one go, and tells you which files it couldn't save, such as a new one without a name.
-- **Works with the apps you have.** Word, Excel, PowerPoint, or just one of them.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/feature-attach-dark.webp">
+        <img src="assets/feature-attach-light.webp" alt="The bar attached to a PowerPoint window that is being moved">
+      </picture>
+      <h3>Right above your work</h3>
+      <p>The bar sits above your Office window and moves with it. Drag it away and it floats. Bring it back and it attaches again.</p>
+    </td>
+    <td width="50%" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/feature-search-dark.webp">
+        <img src="assets/feature-search-light.webp" alt="Search results for budget: open files, a recently closed file and a workspace">
+      </picture>
+      <h3>Type a name. You’re there.</h3>
+      <p>Press <kbd>⌃</kbd> <kbd>K</kbd> to search your open files, the last 10 you closed and your workspaces.</p>
+    </td>
+  </tr>
+</table>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/search-dark.png">
-  <img src="assets/search-light.png" alt="DocTabs search on Mac: open files, recently closed files and workspaces that match the word budget">
-</picture>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/feature-newer-dark.webp">
+        <img src="assets/feature-newer-light.webp" alt="A tab named Contract_v2 with an arrow, and a card that says Contract_v3 is available">
+      </picture>
+      <h3>Know when there’s a newer version</h3>
+      <p>Contract_v2 is open, but Contract_v3 is in the same folder? An arrow on the tab tells you. Right-click to open it.</p>
+    </td>
+    <td width="50%" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/feature-workspaces-dark.webp">
+        <img src="assets/feature-workspaces-light.webp" alt="Colored and pinned tabs, and the menu that opens a workspace with four files">
+      </picture>
+      <h3>One job. All its files.</h3>
+      <p>Save a set of files as a workspace and open them together. Pin tabs and give them colors.</p>
+    </td>
+  </tr>
+</table>
+
+**And also**
+
+- **Pick up where you left off.** Quit an Office app with several files open, and DocTabs offers to reopen them next time.
+- **See what isn’t saved.** A dot marks unsaved changes. **Save All** in the **+** menu saves them in one go, and tells you which files it couldn’t save.
+- **Use the apps you have.** Word, Excel, PowerPoint, or just one of them.
+
+<br>
 
 ### Keep your hands on the keyboard
 
-| Press | To |
-|---|---|
-| <kbd>⌃</kbd> <kbd>Tab</kbd> | Go to the next tab |
-| <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>Tab</kbd> | Go to the previous tab |
-| <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>1</kbd> to <kbd>9</kbd> | Go straight to that tab |
+| Shortcut | What it does |
+|:--|:--|
 | <kbd>⌃</kbd> <kbd>K</kbd> | Search your files |
+| <kbd>⌃</kbd> <kbd>Tab</kbd> | Next tab |
+| <kbd>⌃</kbd> <kbd>⇧</kbd> <kbd>Tab</kbd> | Previous tab |
+| <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>1</kbd> … <kbd>9</kbd> | Straight to that tab |
 
-Shortcuts work while Word, Excel or PowerPoint is in front. You can turn them off: click the DocTabs icon in the menu bar and choose **Settings → Keyboard Shortcuts**.
+<sub>They work while Word, Excel or PowerPoint is in front. To turn them off, click the DocTabs icon in the menu bar and choose <b>Settings → Keyboard Shortcuts</b>.</sub>
+
+<br>
 
 ## On Mac and Windows
 
-- **One click, the right window.** Click a tab and that file comes straight to the front. No menus, no hunting.
-- **Every file, by name.** Two files called Report? DocTabs shows which folder each one lives in.
-- **There when you need it.** The bar appears with Word, Excel or PowerPoint and steps aside when you switch to another app. Prefer to keep it in view? Turn on **Always Show**.
-- **All three apps, or one.** The bar shows the files of the app in front. Choose **All Documents** to see all three apps in one row, with a count for each.
-- **Your order, your way.** Drag tabs into the order that suits your work, and close a file right from its tab.
-- **Where was that saved?** On Mac, right-click a tab and choose **Show in Finder**. On Windows, double-click a tab, then click the magnifying glass to see the file in File Explorer.
-- **Out of the way in one click.** Fold the bar into a small DocTabs logo, and bring your tabs back with another click.
-- **In your language.** English, German, Spanish, French, Mongolian, Russian, Japanese, Korean and Simplified Chinese. It follows your system from the start.
-- **Free, for good.** No account, no subscription, no in-app purchases.
+<table>
+  <tr>
+    <td width="31%"><b>One click, the right window</b></td>
+    <td>Click a tab and that file comes straight to the front.</td>
+  </tr>
+  <tr>
+    <td width="31%"><b>Every file, by name</b></td>
+    <td>Two files called Report? DocTabs shows which folder each one lives in.</td>
+  </tr>
+  <tr>
+    <td width="31%"><b>There when you need it</b></td>
+    <td>The bar appears with Word, Excel or PowerPoint and steps aside when you leave. Turn on <b>Always Show</b> to keep it in view.</td>
+  </tr>
+  <tr>
+    <td width="31%"><b>All three apps, or one</b></td>
+    <td>See the files of the app in front, or choose <b>All Documents</b> for everything in one row.</td>
+  </tr>
+  <tr>
+    <td width="31%"><b>Your order, your way</b></td>
+    <td>Drag tabs into place. Close a file right from its tab.</td>
+  </tr>
+  <tr>
+    <td width="31%"><b>Where was that saved?</b></td>
+    <td>Mac: right-click a tab, then <b>Show in Finder</b>.<br>Windows: double-click a tab, then click the magnifying glass.</td>
+  </tr>
+  <tr>
+    <td width="31%"><b>Out of the way</b></td>
+    <td>Fold the bar into a small DocTabs logo with one click.</td>
+  </tr>
+  <tr>
+    <td width="31%"><b>In your language</b></td>
+    <td>English, German, Spanish, French, Mongolian, Russian, Japanese, Korean and Simplified Chinese.</td>
+  </tr>
+  <tr>
+    <td width="31%"><b>Free, for good</b></td>
+    <td>No account, no subscription, no in-app purchases.</td>
+  </tr>
+</table>
 
-## Install on Mac
+<br>
+
+## Install
+
+### Mac
 
 1. [Download DocTabs.dmg](https://github.com/doctabsapp/DocTabs-releases/releases/latest/download/DocTabs.dmg), open it and drag **DocTabs** into **Applications**.
-2. Open DocTabs. The first time, macOS says it can't check the app. Go to **System Settings → Privacy & Security** and click **Open Anyway**. You only do this once.
+2. Open DocTabs. macOS says it can’t check the app, so go to **System Settings → Privacy & Security** and click **Open Anyway**. You only do this once.
 3. Choose your settings and click **Get Started**.
-4. When macOS asks whether DocTabs can control Word, Excel and PowerPoint, click **Allow**. That's how it sees your open files. It asks once for each app.
+4. macOS asks once for each Office app whether DocTabs can control it. Click **Allow**. That’s how DocTabs sees your open files.
 
-The DocTabs icon appears in the menu bar, and the bar shows up whenever Word, Excel or PowerPoint is in front.
-
-## Install on Windows
+### Windows
 
 1. Open [DocTabs on the Microsoft Store](https://apps.microsoft.com/detail/9pj1jq22qp0w) and click **Get**.
-2. That's it. DocTabs installs in a few seconds. There are no permissions to allow.
+2. Look for the DocTabs icon in the taskbar, next to the clock. If it’s hidden, click the **^** arrow.
 
-The DocTabs icon appears in the taskbar next to the clock. If you don't see it, click the **^** arrow to show hidden icons.
+Need a hand? The [install guide](https://doctabs.app/guide/) has pictures for every step.
 
-Step-by-step guide with pictures for both: [doctabs.app/guide](https://doctabs.app/guide/)
-
-## Requirements
+### What you need
 
 | | Mac | Windows |
-|---|---|---|
-| System | macOS 13 or later | Windows 10 or 11, 64-bit |
-| Processor | Apple silicon or Intel | x64 |
-| Office | Word, Excel or PowerPoint for Mac | Word, Excel or PowerPoint desktop app |
+|:--|:--|:--|
+| **System** | macOS 13 or later | Windows 10 or 11, 64-bit |
+| **Processor** | Apple silicon or Intel | x64 |
+| **Office** | Word, Excel or PowerPoint for Mac | Word, Excel or PowerPoint desktop app |
+
+<br>
 
 ## Updates
 
-On Mac, DocTabs checks for a new version once a day and asks before installing it. You can also choose **Check for Updates…** from its menu bar icon. On Windows, the Microsoft Store keeps DocTabs up to date for you.
+On **Mac**, DocTabs checks once a day and asks before it installs anything. To check right away, choose **Check for Updates…** from its menu bar icon. On **Windows**, the Microsoft Store does it for you.
 
-**Updating from 1.0 on Mac?** macOS may ask you to allow Word, Excel and PowerPoint again. Click **Allow**. If DocTabs doesn't come back after the update, open it once from **Applications**.
+> [!NOTE]
+> **Updating from 1.0 on Mac?** macOS may ask about Word, Excel and PowerPoint again. Click **Allow**. If DocTabs doesn’t come back after the update, open it once from **Applications**.
 
-Mac downloads and what changed in each version are on the [Releases](https://github.com/doctabsapp/DocTabs-releases/releases) page.
+See what changed in each version on the [Releases](https://github.com/doctabsapp/DocTabs-releases/releases) page.
+
+<br>
 
 ## Your files stay yours
 
-DocTabs knows the names, locations and save status of your open files. On Mac, it also checks file names and dates in the same folder to spot a newer version. It never reads what's inside, and it sends nothing about them. It opens, saves or closes a file only when you ask. No account, no sign-in.
+- **What DocTabs knows:** the names, locations and save status of your open files. On Mac, it also checks file names and dates in the same folder to spot a newer version.
+- **What it never does:** read what’s inside, or send anything about your files.
+- **When it acts:** it opens, saves or closes a file only when you ask.
+- **An anonymous count, if you like.** You can share one signal a day so we know how many people use DocTabs: a random ID, the app and system versions, and the language. On Mac it is off unless you turn it on. On Windows it is on, and you can turn it off. You’ll find it in the DocTabs menu, under **Settings → Share Anonymous Usage Data**.
 
-Want to help us count how many people use DocTabs? You can share one anonymous signal a day: a random ID, the app and system versions, and the language. On Mac, sharing is off unless you turn it on. On Windows, it is on, and you can turn it off. To change it, click the DocTabs icon and choose **Settings → Share Anonymous Usage Data**. Read the full [Privacy Policy](https://doctabs.app/privacy/).
+Read the full [Privacy Policy](https://doctabs.app/privacy/).
+
+<br>
 
 ## Get in touch
 
-Found a bug or have an idea? [Open an issue](https://github.com/doctabsapp/DocTabs-releases/issues) or write to [support@doctabs.app](mailto:support@doctabs.app). We read every message.
+- **Found a bug or have an idea?** [Open an issue](https://github.com/doctabsapp/DocTabs-releases/issues) or write to [support@doctabs.app](mailto:support@doctabs.app). We read every message.
+- **Writing about DocTabs?** Logos and screenshots are in the [Press Kit](https://doctabs.app/press/).
 
-Writing about DocTabs? Logos and screenshots are in the [Press Kit](https://doctabs.app/press/).
+<br>
 
-DocTabs is made by Daymonthyear LLC. It is free, and it stays free.
+---
 
-[doctabs.app](https://doctabs.app) · [Facebook](https://www.facebook.com/doctabsapp) · [Instagram](https://www.instagram.com/doctabs.app/) · [YouTube](https://www.youtube.com/@doctabsapp) · [X](https://x.com/doctabsapp)
+<p align="center">
+  <a href="https://doctabs.app">doctabs.app</a> &nbsp;·&nbsp;
+  <a href="https://www.facebook.com/doctabsapp">Facebook</a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/doctabs.app/">Instagram</a> &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@doctabsapp">YouTube</a> &nbsp;·&nbsp;
+  <a href="https://x.com/doctabsapp">X</a>
+</p>
 
-<sub>Microsoft, Windows, Word, Excel and PowerPoint are trademarks of Microsoft Corporation. Apple, Mac, macOS and Finder are trademarks of Apple Inc. DocTabs is not affiliated with either company.</sub>
+<p align="center">
+  <sub>Made by Daymonthyear LLC. Free, and it stays free.</sub>
+</p>
+
+<p align="center">
+  <sub>Microsoft, Windows, Word, Excel and PowerPoint are trademarks of Microsoft Corporation. Apple, Mac, macOS and Finder are trademarks of Apple Inc. DocTabs is not affiliated with either company.</sub>
+</p>
