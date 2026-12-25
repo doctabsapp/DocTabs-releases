@@ -18,7 +18,7 @@ body:
     id: system-version
     attributes:
       label: System version
-      placeholder: macOS 15.1 or Windows 11 24H2
+      placeholder: macOS 27.3.1 or Windows 11 25H2
     validations:
       required: true
   - type: input
@@ -26,14 +26,14 @@ body:
     attributes:
       label: DocTabs version
       description: Click the DocTabs icon and choose About DocTabs.
-      placeholder: "1.0.0"
+      placeholder: "2.0"
     validations:
       required: true
   - type: input
     id: office-version
     attributes:
       label: Office version
-      placeholder: Microsoft 365, Word 16.89
+      placeholder: Microsoft 365, Word 16.118
   - type: textarea
     id: what-happened
     attributes:
